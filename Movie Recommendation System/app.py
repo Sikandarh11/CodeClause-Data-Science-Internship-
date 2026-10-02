@@ -1,6 +1,8 @@
 import pickle
 from flask import Flask, render_template, request
 
+import utils.transport
+import utils.session
 # Load movie data
 movies = pickle.load(open(r'movies.pkl', 'rb'))
 
