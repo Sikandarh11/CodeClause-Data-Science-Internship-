@@ -3,6 +3,8 @@ from werkzeug.utils import secure_filename
 import os
 import cv2
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 UPLOAD_FOLDER = 'uploads'
